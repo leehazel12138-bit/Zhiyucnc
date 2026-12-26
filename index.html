@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zhiyu Machinery | CNC Machines from Tengzhou, China</title>
+<meta name="description" content="Vertical machining centers, gantry machining centers, drilling & tapping centers and CNC lathes, personally sourced and inspected in Tengzhou, China.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#0b0e12;color:#e8ecf1}
+a{color:#ff6a00;text-decoration:none}header{position:sticky;top:0;background:rgba(11,14,18,.92);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222}
+.logo{font-size:28px;font-weight:900;letter-spacing:2px}.logo span{color:#ff6a00}
+button{background:#1a2029;color:#fff;border:1px solid #333;padding:8px 14px;border-radius:8px;cursor:pointer}
+.hero{padding:90px 5% 70px;background:linear-gradient(120deg,#0b0e12 40%,#1c2733)}
+.hero small{color:#ff6a00;letter-spacing:4px}.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.02;margin:18px 0}
+.hero p{max-width:680px;color:#aeb8c4;font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#ff6a00;color:#fff;padding:14px 24px;border-radius:10px;font-weight:700;margin-right:12px}
+.btn.wa{background:#1faa55}section{padding:60px 5%}h2{font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#12171f;border:1px solid #232b36;border-radius:16px;padding:22px}.card h3{margin:0 0 8px;font-size:24px}
+.card p{color:#aeb8c4;line-height:1.55}.spec{color:#fff;background:#0b0e12;border-radius:10px;padding:12px;font-size:14px;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.steps div{background:#12171f;padding:20px;border-radius:14px}
+input,textarea,select{width:100%;padding:13px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#12171f;color:#fff}
+footer{padding:36px 5%;border-top:1px solid #222;color:#8b96a5}
+.float{position:fixed;right:18px;bottom:18px;background:#1faa55;color:#fff;padding:14px 18px;border-radius:999px;font-weight:700}
+</style></head><body>
+<header><div class="logo">ZHIYU<span>.</span></div><div><button onclick="setLang('en')">EN</button> <button onclick="setLang('zh')">中文</button></div></header>
+<div class="hero"><small data-en="TENGZHOU · SHANDONG · CHINA" data-zh="中国 · 山东 · 滕州">TENGZHOU · SHANDONG · CHINA</small>
+<h1 data-en="Precision machines.<br>Personally sourced." data-zh="精密机床。<br>亲自把关选机。">Precision machines.<br>Personally sourced.</h1>
+<p data-en="I'm Lee, from Tengzhou — China's machine tool town. I personally select, inspect and ship CNC machines for overseas buyers, with photos and video before loading." data-zh="我是Lee，来自中国机床之乡滕州。我亲自为海外买家选机、验机、发货，装柜前提供照片和视频。">I'm Lee, from Tengzhou — China's machine tool town. I personally select, inspect and ship CNC machines for overseas buyers, with photos and video before loading.</p>
+<a class="btn" href="#quote" data-en="Get a Quote" data-zh="获取报价">Get a Quote</a>
+<a class="btn wa" href="https://wa.me/8617683251517?text=Hello%20Lee%2C%20I%20want%20a%20CNC%20machine%20quote." target="_blank">WhatsApp</a></div>
+
+<section><h2 data-en="Machines" data-zh="机床产品">Machines</h2><div class="grid" id="grid"></div>
+<p style="color:#8b96a5" data-en="Full specifications, options and FOB/CIF pricing confirmed per inquiry." data-zh="完整参数、选配与FOB/CIF价格按询盘确认。">Full specifications, options and FOB/CIF pricing confirmed per inquiry.</p></section>
+
+<section><h2 data-en="How it works" data-zh="合作流程">How it works</h2><div class="steps">
+<div><b>1. Inquiry</b><p>Send model, destination port and options on WhatsApp.</p></div>
+<div><b>2. Quotation</b><p>Machine price, packing, freight and lead time in one quote.</p></div>
+<div><b>3. Inspection</b><p>Running test, photos and video before shipment.</p></div>
+<div><b>4. Loading &amp; Shipping</b><p>Export packing, container loading photos, documents.</p></div>
+<div><b>5. Support</b><p>Remote setup guidance and spare parts support.</p></div></div></section>
+
+<section id="quote"><h2 data-en="Request a Quote" data-zh="询价">Request a Quote</h2>
+<p>Contact: <b>Lee</b> · WhatsApp / Phone: <a href="https://wa.me/8617683251517">+86 176 8325 1517</a></p>
+<input id="name" placeholder="Your name / 姓名"><input id="country" placeholder="Country & destination port / 国家和目的港">
+<select id="model"></select><textarea id="msg" rows="4" placeholder="Quantity, options, questions / 数量、选配、问题"></textarea>
+<button class="btn" style="border:0" onclick="sendWA()" data-en="Send via WhatsApp" data-zh="通过WhatsApp发送">Send via WhatsApp</button></section>
+<footer>Zhiyu Machinery · Tengzhou, Shandong, China · Lee · +86 176 8325 1517</footer>
+<a class="float" href="https://wa.me/8617683251517" target="_blank">WhatsApp</a>
+<script>
+const M=[
+["VMC650","Vertical Machining Center","立式加工中心","650×400×500","800×400"],
+["VMC850","Vertical Machining Center","立式加工中心","800×500×500","1000×500"],
+["VMC855","Vertical Machining Center","立式加工中心","800×550×550","1000×550"],
+["VMC1160","Vertical Machining Center","立式加工中心","1100×600×600","—"],
+["VMC1165","Vertical Machining Center","立式加工中心","1100×650×650","—"],
+["VMC1270","Vertical Machining Center","立式加工中心","1200×700×700","1200×700"],
+["T6","Drilling & Tapping Center","钻攻中心","600×400×350","700×400"],
+["GMC1611","Gantry Machining Center","龙门加工中心","1600×1100×800","—"],
+["GMC2013","Gantry Machining Center","龙门加工中心","2000×1300×800","—"],
+["GMC2016","Gantry Machining Center","龙门加工中心","2000×1600×800","—"],
+["GMC2518","Gantry Machining Center","龙门加工中心","2500×1800×1000","—"],
+["GMC3018","Gantry Machining Center","龙门加工中心","3000×1800×1000","—"],
+["650","Machine Frame (Bare Machine)","机床光机","650×400×500","800×400"],
+["CK6140","CNC Lathe","数控车床","Swing Ø400 · Spindle bore Ø52","1000 between centers"],
+["5H","Turret Milling Machine","炮塔铣床","Full specs on inquiry","—"]];
+let lang='en';
+function render(){document.getElementById('grid').innerHTML=M.map(m=>`<div class="card"><h3>${m[0]}</h3><p>${lang=='en'?m[1]:m[2]}</p><div class="spec">${lang=='en'?'Travel X×Y×Z':'行程 X×Y×Z'}: ${m[3]} mm<br>${lang=='en'?'Table':'工作台'}: ${m[4]} mm</div><p><a href="https://wa.me/8617683251517?text=${encodeURIComponent('Hello Lee, please quote '+m[0])}" target="_blank">${lang=='en'?'Ask price →':'询价 →'}</a></p></div>`).join('');
+document.getElementById('model').innerHTML=M.map(m=>`<option>${m[0]} ${m[1]}</option>`).join('');}
+function setLang(l){lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.innerHTML=e.dataset[l]);render();}
+function sendWA(){const t=`Hello Lee, I'm ${name.value}. Country/port: ${country.value}. Model: ${model.value}. ${msg.value}`;open('https://wa.me/8617683251517?text='+encodeURIComponent(t));}
+render();
+</script></body></html>
