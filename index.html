@@ -308,7 +308,7 @@ function specTable(m){
  const rows=Object.keys(data).filter(k=>LABELS[k]).map(k=>{
    const f=data[k];const v=f.status=='pending'?(lang=='en'?'Confirmed on inquiry':'待确认 / 询盘确认'):(lang=='en'?(f.value_en||f.value):f.value);
    const B={verified:['Verified','已核'],reference:['Reference','参考'],pending:['Pending','待确认'],conflict:['Conflict','冲突待确认']};const b=B[f.status]||B.pending;return `<tr><td>${LABELS[k][lang=='en'?0:1]}</td><td>${v}<span class="badge ${f.status}">${b[lang=='en'?0:1]}</span></td></tr>`;}).join('');
- const note=lang=='en'?'Verified items are from the original/Daxing/Chenghai catalogs. Items marked reference are same-class reference configurations only — confirm on inquiry. Final specification is confirmed in the written quotation.':'已核项来自原站/大兴/成海目录；标参考的为同规格参考配置，询盘确认；最终参数以书面报价单为准。';
+ const note=lang=='en'?'Verified items are public values from the original catalog / Daxing factory website, pending Lee review. Items marked reference (e.g. Chenghai and other same-class sources) are reference configurations only — confirm on inquiry. Final specification is confirmed in the written quotation.':'已核项为原站目录 / 大兴官网公开值，待Lee复核；标参考的（如成海等同规格来源）仅作参考配置，询盘确认；最终参数以书面报价单为准。';
  return `<div class="specwrap"><table class="spectable">${rows}</table></div><p style="color:#93a1b1;font-size:13px">${note}</p>`;
 }
 function filterNews(cat,btn){
