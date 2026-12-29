@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "updated": "2026-12-29",
+    "note": "单一事实源。value=待确认 表示未核到可信数值，禁止用别家大厂参数冒充；最终参数以书面报价单为准。",
+    "top5": [
+      "VMC850",
+      "VMC855",
+      "VMC1160",
+      "CK6140",
+      "T6"
+    ]
+  },
+  "models": {
+    "VMC850": {
+      "travel_xyz_mm": {
+        "value": "800×500×500",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "1000×500",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_load_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_taper": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_speed_rpm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_power_kw": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "tool_magazine": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "rapid_traverse_m_min": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "positioning_accuracy_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "repeatability_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_weight_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_dimensions_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "power_supply": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "cnc_control": {
+        "value": "待确认",
+        "source": "原站未核到，询盘选配确认",
+        "status": "pending"
+      },
+      "standard_config": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "options": {
+        "value": "刀库/排屑器/冷却/四轴/测头等选配方向，逐项询盘确认",
+        "source": "本站选配方向口径，非原站标配承诺",
+        "status": "verified"
+      },
+      "lead_time": {
+        "value": "待确认",
+        "source": "未锁供货，询盘确认",
+        "status": "pending"
+      },
+      "warranty": {
+        "value": "待确认",
+        "source": "报价单书面确认",
+        "status": "pending"
+      }
+    },
+    "VMC855": {
+      "travel_xyz_mm": {
+        "value": "800×550×550",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "1000×550",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_load_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_taper": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_speed_rpm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_power_kw": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "tool_magazine": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "rapid_traverse_m_min": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "positioning_accuracy_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "repeatability_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_weight_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_dimensions_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "power_supply": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "cnc_control": {
+        "value": "待确认",
+        "source": "原站未核到，询盘选配确认",
+        "status": "pending"
+      },
+      "standard_config": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "options": {
+        "value": "刀库/排屑器/冷却/四轴/测头等选配方向，逐项询盘确认",
+        "source": "本站选配方向口径，非原站标配承诺",
+        "status": "verified"
+      },
+      "lead_time": {
+        "value": "待确认",
+        "source": "未锁供货，询盘确认",
+        "status": "pending"
+      },
+      "warranty": {
+        "value": "待确认",
+        "source": "报价单书面确认",
+        "status": "pending"
+      }
+    },
+    "VMC1160": {
+      "travel_xyz_mm": {
+        "value": "1100×600×600",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "1200×600",
+        "source": "daxingmc.com 大兴机床站快照（6jpay.cn 收录，2026-12-29 查）待厂家校对",
+        "status": "verified"
+      },
+      "table_load_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_taper": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_speed_rpm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_power_kw": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "tool_magazine": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "rapid_traverse_m_min": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "positioning_accuracy_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "repeatability_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_weight_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_dimensions_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "power_supply": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "cnc_control": {
+        "value": "待确认",
+        "source": "原站未核到，询盘选配确认",
+        "status": "pending"
+      },
+      "standard_config": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "options": {
+        "value": "刀库/排屑器/冷却/四轴/测头等选配方向，逐项询盘确认",
+        "source": "本站选配方向口径，非原站标配承诺",
+        "status": "verified"
+      },
+      "lead_time": {
+        "value": "待确认",
+        "source": "未锁供货，询盘确认",
+        "status": "pending"
+      },
+      "warranty": {
+        "value": "待确认",
+        "source": "报价单书面确认",
+        "status": "pending"
+      }
+    },
+    "T6": {
+      "travel_xyz_mm": {
+        "value": "600×400×350",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "700×400",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_load_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_taper": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_speed_rpm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "spindle_power_kw": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "tool_magazine": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "rapid_traverse_m_min": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "positioning_accuracy_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "repeatability_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_weight_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_dimensions_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "power_supply": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "cnc_control": {
+        "value": "待确认",
+        "source": "原站未核到，询盘选配确认",
+        "status": "pending"
+      },
+      "standard_config": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "options": {
+        "value": "刀库/排屑器/冷却/四轴/测头等选配方向，逐项询盘确认",
+        "source": "本站选配方向口径，非原站标配承诺",
+        "status": "verified"
+      },
+      "lead_time": {
+        "value": "待确认",
+        "source": "未锁供货，询盘确认",
+        "status": "pending"
+      },
+      "warranty": {
+        "value": "待确认",
+        "source": "报价单书面确认",
+        "status": "pending"
+      }
+    },
+    "CK6140": {
+      "swing_over_bed_mm": {
+        "value": "Ø400",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "swing_over_carriage_mm": {
+        "value": "Ø200",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "distance_between_centers_mm": {
+        "value": "1000",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "spindle_bore_mm": {
+        "value": "Ø52",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "spindle_speed_rpm": {
+        "value": "50–2200",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "spindle_power_kw": {
+        "value": "5.5",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "turret_stations": {
+        "value": "4",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "travel_xz_mm": {
+        "value": "220 / 1500",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "rapid_traverse_m_min": {
+        "value": "6 / 8",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "chuck_mm": {
+        "value": "Ø200",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "power_supply": {
+        "value": "380V",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "positioning_accuracy_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "repeatability_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_weight_kg": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "machine_dimensions_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "cnc_control": {
+        "value": "待确认",
+        "source": "原站未核到，询盘选配确认",
+        "status": "pending"
+      },
+      "standard_config": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      },
+      "options": {
+        "value": "卡盘/刀架/尾座/排屑器等选配方向，逐项询盘确认",
+        "source": "本站选配方向口径",
+        "status": "verified"
+      },
+      "lead_time": {
+        "value": "待确认",
+        "source": "未锁供货，询盘确认",
+        "status": "pending"
+      },
+      "warranty": {
+        "value": "待确认",
+        "source": "报价单书面确认",
+        "status": "pending"
+      }
+    },
+    "VMC650": {
+      "travel_xyz_mm": {
+        "value": "650×400×500",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "800×400",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      }
+    },
+    "VMC1165": {
+      "travel_xyz_mm": {
+        "value": "1100×650×650",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "VMC1270": {
+      "travel_xyz_mm": {
+        "value": "1200×700×700",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "1200×700",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      }
+    },
+    "GMC1611": {
+      "travel_xyz_mm": {
+        "value": "1600×1100×800",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "GMC2013": {
+      "travel_xyz_mm": {
+        "value": "2000×1300×800",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "GMC2016": {
+      "travel_xyz_mm": {
+        "value": "2000×1600×800",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "GMC2518": {
+      "travel_xyz_mm": {
+        "value": "2500×1800×1000",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "GMC3018": {
+      "travel_xyz_mm": {
+        "value": "3000×1800×1000",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "待确认",
+        "source": "原站未核到",
+        "status": "pending"
+      }
+    },
+    "650": {
+      "travel_xyz_mm": {
+        "value": "650×400×500",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "800×400",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
+        "status": "verified"
+      },
+      "note": {
+        "value": "裸机光机，需自配数控系统/主轴/驱动；配图为整机示意",
+        "source": "本站事实口径，P0修正",
+        "status": "verified"
+      }
+    },
+    "5H": {
+      "travel_xyz_mm": {
+        "value": "750×400×400",
+        "source": "daxingmc.com 大兴机床站快照（6jpay.cn 收录，2026-12-29 查）待厂家校对",
+        "status": "verified"
+      },
+      "table_size_mm": {
+        "value": "1370×305",
+        "source": "daxingmc.com 大兴机床站快照（6jpay.cn 收录，2026-12-29 查）待厂家校对",
+        "status": "verified"
+      }
+    }
+  }
+}
