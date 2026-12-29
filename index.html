@@ -53,7 +53,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 .news h3{margin:8px 0;font-size:21px;line-height:1.35}
 .news .hint{color:#93a1b1;font-size:14px}
 .news .article p{color:#c7d0db;line-height:1.75;margin:14px 0 0}
-.spectable{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+.specwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}.spectable{width:100%;min-width:320px;border-collapse:collapse;font-size:14px}.badge{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-left:8px;white-space:nowrap;vertical-align:middle}.badge.verified{background:rgba(46,204,113,.14);color:#2ecc71;border:1px solid rgba(46,204,113,.45)}.badge.reference{background:rgba(255,140,59,.14);color:#ff8c3b;border:1px solid rgba(255,140,59,.45)}.badge.pending{background:rgba(147,161,177,.14);color:#93a1b1;border:1px solid rgba(147,161,177,.45)}.badge.conflict{background:rgba(255,80,80,.14);color:#ff6b6b;border:1px solid rgba(255,80,80,.5)}
 .spectable td{border:1px solid #2a3442;padding:9px 12px;color:#c7d0db;line-height:1.5}
 .spectable td:first-child{color:#93a1b1;width:42%;background:#0b0e12}
 .news .tag{display:inline-block;background:rgba(255,106,0,.14);color:#ff8c3b;border:1px solid rgba(255,106,0,.4);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-bottom:8px}
@@ -307,9 +307,9 @@ function specTable(m){
  const data=MODELS[m[0]]||{};
  const rows=Object.keys(data).filter(k=>LABELS[k]).map(k=>{
    const f=data[k];const v=f.status=='pending'?(lang=='en'?'Confirmed on inquiry':'待确认 / 询盘确认'):(lang=='en'?(f.value_en||f.value):f.value);
-   return `<tr><td>${LABELS[k][lang=='en'?0:1]}</td><td>${v}</td></tr>`;}).join('');
+   const B={verified:['Verified','已核'],reference:['Reference','参考'],pending:['Pending','待确认'],conflict:['Conflict','冲突待确认']};const b=B[f.status]||B.pending;return `<tr><td>${LABELS[k][lang=='en'?0:1]}</td><td>${v}<span class="badge ${f.status}">${b[lang=='en'?0:1]}</span></td></tr>`;}).join('');
  const note=lang=='en'?'Verified items are from the original/Daxing/Chenghai catalogs. Items marked reference are same-class reference configurations only — confirm on inquiry. Final specification is confirmed in the written quotation.':'已核项来自原站/大兴/成海目录；标参考的为同规格参考配置，询盘确认；最终参数以书面报价单为准。';
- return `<table class="spectable">${rows}</table><p style="color:#93a1b1;font-size:13px">${note}</p>`;
+ return `<div class="specwrap"><table class="spectable">${rows}</table></div><p style="color:#93a1b1;font-size:13px">${note}</p>`;
 }
 function filterNews(cat,btn){
  document.querySelectorAll('.newsfilters button').forEach(b=>b.classList.toggle('on',b==btn));
