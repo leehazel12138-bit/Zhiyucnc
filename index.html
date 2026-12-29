@@ -33,6 +33,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
 #lightbox img{max-width:96vw;max-height:92vh;border-radius:12px}
 
+.illus{color:#7d8a99!important;font-size:12px;margin-top:8px!important}.gallery figcaption .illus{display:block}
 .card .actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .detailbtn{background:transparent;border:1px solid #ff6a00;color:#ff8c3b;padding:8px 16px;border-radius:8px;font-weight:700;cursor:pointer}
 .detailbtn:hover{background:#ff6a00;color:#fff}
@@ -43,8 +44,8 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 #detailcard h3{margin:0 0 4px;font-size:32px}
 #detailcard h4{margin:20px 0 6px;color:#ff8c3b;font-size:16px;letter-spacing:1px}
 #detailcard p{color:#c7d0db;line-height:1.7;margin:0}
-#detailclose{float:right;background:#1a2029;border:1px solid #333;color:#fff;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
-.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+#detailclose{position:fixed;top:18px;right:18px;z-index:61;background:#1a2029;border:1px solid #333;color:#fff;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px;margin-top:28px}
 .news details{background:#12171f;border:1px solid #232b36;border-radius:16px;padding:22px}
 .news summary{cursor:pointer;list-style:none}
 .news summary::-webkit-details-marker{display:none}
@@ -53,7 +54,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 .news .hint{color:#93a1b1;font-size:14px}
 .news .article p{color:#c7d0db;line-height:1.75;margin:14px 0 0}
 @media(max-width:640px){#detailcard .dbody{padding:20px}#detailcard h3{font-size:26px}}
-@media(max-width:640px){nav{display:none}.hero{min-height:70vh}}
+@media(max-width:640px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px;-webkit-overflow-scrolling:touch}nav a{white-space:nowrap}.hero{min-height:70vh}}
 </style></head><body>
 <header>
 <div class="logo">ZHIYU<span>.</span></div>
@@ -110,7 +111,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 
 <section id="gallery">
 <h2 data-en="Gallery" data-zh="图库">Gallery</h2>
-<p class="sub" data-en="Real machines from our Tengzhou supply base. Tap any photo to enlarge." data-zh="滕州供应基地的真实机床照片，点击任意图片放大查看。">Real machines from our Tengzhou supply base. Tap any photo to enlarge.</p>
+<p class="sub" data-en="Illustrations — actual machine confirmed by inspection photos. Tap any photo to enlarge." data-zh="示意图，实物以验机照片为准。点击任意图片放大查看。">Illustrations — actual machine confirmed by inspection photos. Tap any photo to enlarge.</p>
 <div class="gallery" id="galleryGrid"></div>
 </section>
 
@@ -293,16 +294,18 @@ function openDetail(i){
  const L=lang=='en'?['Applications','Workpiece / Mold Size','Options','Full specifications, price and lead time confirmed on inquiry.','Ask Price on WhatsApp →']
                   :['适用工件 / 行业','适合的模具 / 工件尺寸','可选配置','完整参数、价格和交期询盘确认。','WhatsApp 询价 →'];
  document.getElementById('detailcard').innerHTML=
- `<button id="detailclose" onclick="closeDetail()" aria-label="Close">×</button><img src="${IMG[m[1]]}" alt="${m[0]}"><div class="dbody"><h3>${m[0]}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><h4>${L[0]}</h4><p>${d[0]}</p><h4>${L[1]}</h4><p>${d[1]}</p><h4>${L[2]}</h4><p>${d[2]}</p><p style="margin-top:16px;color:#93a1b1">${L[3]}</p><a class="btn wa" href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${L[4]}</a></div>`;
- document.getElementById('detailbox').style.display='flex';
+ `<button id="detailclose" onclick="closeDetail()" aria-label="${lang=='en'?'Close':'关闭'}">×</button><img src="${IMG[m[1]]}" alt="${m[0]}"><div class="dbody"><h3>${dname(m)}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><h4>${L[0]}</h4><p>${d[0]}</p><h4>${L[1]}</h4><p>${d[1]}</p><h4>${L[2]}</h4><p>${d[2]}</p>${m[0]=='650'?`<p style="margin-top:16px;color:#ffb37a">${lang=='en'?'Photo shows a complete machine for illustration. This is a bare machine frame — you fit your own CNC system, spindle and drives.':'配图为整机示意。本品为裸机光机，需自配数控系统、主轴和驱动。'}</p>`:``}<p class="illus">${ILLUS()}</p><p style="margin-top:16px;color:#93a1b1">${L[3]}</p><a class="btn wa" href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${L[4]}</a></div>`;
+ document.getElementById('detailbox').style.display='flex';document.body.style.overflow='hidden';
 }
-function closeDetail(){curDetail=-1;document.getElementById('detailbox').style.display='none';}
+function closeDetail(){curDetail=-1;document.getElementById('detailbox').style.display='none';document.body.style.overflow='';}
 document.addEventListener('keydown',e=>{if(e.key=='Escape')closeDetail();});
 
+function dname(m){return m[0]=='650'?(lang=='en'?'650 Machine Frame':'650光机'):m[0];}
+const ILLUS=()=>lang=='en'?'Illustration — actual machine confirmed by inspection photos':'示意图，实物以验机照片为准';
 function render(){
- document.getElementById('grid').innerHTML=M.map((m,i)=>`<div class="card"><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><div class="body"><h3>${m[0]}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><div class="actions"><button class="detailbtn" onclick="openDetail(${i})">${lang=='en'?'Details':'详情'}</button><a href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${lang=='en'?'Ask Price →':'询价 →'}</a></div></div></div>`).join('');
- document.getElementById('galleryGrid').innerHTML=M.map(m=>`<figure><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><figcaption>${m[0]} · ${lang=='en'?m[2]:m[3]}</figcaption></figure>`).join('');
- document.getElementById('model').innerHTML=M.map(m=>`<option>${m[0]} ${lang=='en'?m[2]:m[3]}</option>`).join('');
+ document.getElementById('grid').innerHTML=M.map((m,i)=>`<div class="card"><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><div class="body"><h3>${dname(m)}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><p class="illus">${ILLUS()}</p><div class="actions"><button class="detailbtn" onclick="openDetail(${i})">${lang=='en'?'Details':'详情'}</button><a href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${lang=='en'?'Ask Price →':'询价 →'}</a></div></div></div>`).join('');
+ document.getElementById('galleryGrid').innerHTML=M.map(m=>`<figure><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><figcaption>${dname(m)} · ${lang=='en'?m[2]:m[3]}<span class="illus">${ILLUS()}</span></figcaption></figure>`).join('');
+ document.getElementById('model').innerHTML=`<option value="">${lang=='en'?'Select a model':'请选择机型'}</option>`+M.map(m=>`<option>${dname(m)} ${lang=='en'?m[2]:m[3]}</option>`).join('');
  if(curDetail>=0)openDetail(curDetail);
 }
 function setLang(l){
@@ -312,14 +315,20 @@ function setLang(l){
  document.querySelectorAll('[data-en-ph]').forEach(e=>e.placeholder=e.dataset[l+'Ph']);
  document.getElementById('btn-en').classList.toggle('on',l=='en');
  document.getElementById('btn-zh').classList.toggle('on',l=='zh');
- render();
+ render();updateHints();
 }
 function zoom(src){document.getElementById('lightImg').src=src;document.getElementById('lightbox').style.display='flex';}
 function sendWA(){
+ const nm=document.getElementById('name'),ct=document.getElementById('country'),md=document.getElementById('model');
+ const miss=[nm,ct,md].filter(e=>!e.value.trim());
+ [nm,ct,md].forEach(e=>e.style.borderColor=miss.includes(e)?'#ff4444':'');
+ if(miss.length){alert(lang=='zh'?'请填写姓名、国家/目的港，并选择机型。':'Please fill in your name and country/port, and select a model.');miss[0].focus();return;}
  const t=lang=='zh'
   ?`你好 Lee，我是${document.getElementById('name').value}。国家/目的港：${document.getElementById('country').value}。机型：${document.getElementById('model').value}。${document.getElementById('msg').value}`
   :`Hello Lee, I am ${document.getElementById('name').value}. Country/port: ${document.getElementById('country').value}. Model: ${document.getElementById('model').value}. ${document.getElementById('msg').value}`;
  open('https://wa.me/8617683251517?text='+encodeURIComponent(t));
 }
+function updateHints(){document.querySelectorAll('.news details').forEach(d=>{const h=d.querySelector('.hint');if(h)h.textContent=d.open?(lang=='zh'?'收起 ↑':'Collapse ↑'):(lang=='zh'?'展开阅读 ↓':'Read article ↓');});}
+document.querySelectorAll('.news details').forEach(d=>d.addEventListener('toggle',updateHints));
 setLang(lang);
 </script></body></html>
