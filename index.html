@@ -32,6 +32,27 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 .float{position:fixed;right:18px;bottom:18px;background:#1faa55;color:#fff;padding:15px 20px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:9}
 #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
 #lightbox img{max-width:96vw;max-height:92vh;border-radius:12px}
+
+.card .actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.detailbtn{background:transparent;border:1px solid #ff6a00;color:#ff8c3b;padding:8px 16px;border-radius:8px;font-weight:700;cursor:pointer}
+.detailbtn:hover{background:#ff6a00;color:#fff}
+#detailbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:flex-start;justify-content:center;z-index:60;padding:24px 14px;overflow-y:auto}
+#detailcard{background:#12171f;border:1px solid #2a3442;border-radius:20px;max-width:760px;width:100%;overflow:hidden}
+#detailcard img{width:100%;max-height:340px;object-fit:cover;display:block;background:#fff}
+#detailcard .dbody{padding:26px}
+#detailcard h3{margin:0 0 4px;font-size:32px}
+#detailcard h4{margin:20px 0 6px;color:#ff8c3b;font-size:16px;letter-spacing:1px}
+#detailcard p{color:#c7d0db;line-height:1.7;margin:0}
+#detailclose{float:right;background:#1a2029;border:1px solid #333;color:#fff;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+.news details{background:#12171f;border:1px solid #232b36;border-radius:16px;padding:22px}
+.news summary{cursor:pointer;list-style:none}
+.news summary::-webkit-details-marker{display:none}
+.news .date{color:#ff8c3b;font-size:13px;letter-spacing:2px;font-weight:700}
+.news h3{margin:8px 0;font-size:21px;line-height:1.35}
+.news .hint{color:#93a1b1;font-size:14px}
+.news .article p{color:#c7d0db;line-height:1.75;margin:14px 0 0}
+@media(max-width:640px){#detailcard .dbody{padding:20px}#detailcard h3{font-size:26px}}
 @media(max-width:640px){nav{display:none}.hero{min-height:70vh}}
 </style></head><body>
 <header>
@@ -41,6 +62,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 <a href="#why" data-en="Why Zhiyu" data-zh="为什么选知予">Why Zhiyu</a>
 <a href="#process" data-en="How It Works" data-zh="合作流程">How It Works</a>
 <a href="#service" data-en="Service &amp; Support" data-zh="售后服务">Service &amp; Support</a>
+<a href="#news" data-en="News" data-zh="新闻">News</a>
 <a href="#faq" data-en="FAQ" data-zh="常见问题">FAQ</a>
 <a href="#quote" data-en="Get a Quote" data-zh="获取报价">Get a Quote</a>
 </nav>
@@ -112,6 +134,80 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 </div>
 </section>
 
+
+<section id="news">
+<h2 data-en="News &amp; Guides" data-zh="新闻与选机指南">News &amp; Guides</h2>
+<p class="sub" data-en="Practical guides on choosing, inspecting, shipping and maintaining CNC machines, written from Tengzhou." data-zh="关于选机、验机、发货和保养的实用指南，写于滕州。">Practical guides on choosing, inspecting, shipping and maintaining CNC machines, written from Tengzhou.</p>
+<div class="news">
+<details>
+<summary><div class="date" data-en="Dec 28, 2026" data-zh="2026年12月28日">Dec 28, 2026</div>
+<h3 data-en="VMC850 or VMC855: How to Choose" data-zh="VMC850 还是 VMC855，怎么选">VMC850 or VMC855: How to Choose</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="Both machines sit in the same class, and the difference is working space. The VMC850 travels 800×500×500 mm on a 1000×500 mm table. The VMC855 travels 800×550×550 mm on a 1000×550 mm table. That extra 50 mm in Y and Z is the whole decision." data-zh="两台机器属于同一级别，区别在加工空间。VMC850 行程 800×500×500 mm，工作台 1000×500 mm；VMC855 行程 800×550×550 mm，工作台 1000×550 mm。Y 向和 Z 向多出的 50 mm，就是选择的关键。">Both machines sit in the same class, and the difference is working space. The VMC850 travels 800×500×500 mm on a 1000×500 mm table. The VMC855 travels 800×550×550 mm on a 1000×550 mm table. That extra 50 mm in Y and Z is the whole decision.</p>
+<p data-en="Start from your largest mold plate, not your average job. Add room for clamps, a vise, or a fixture plate around the workpiece. If your plates regularly approach 500 mm in width, the VMC855 keeps you from rotating parts or splitting setups." data-zh="从你最大的模具板出发选，不要按平均工件选。工件四周还要留压板、虎钳或工装板的空间。如果你的板宽经常接近 500 mm，选 VMC855 就不用转方向装夹或拆分工序。">Start from your largest mold plate, not your average job. Add room for clamps, a vise, or a fixture plate around the workpiece. If your plates regularly approach 500 mm in width, the VMC855 keeps you from rotating parts or splitting setups.</p>
+<p data-en="Z travel matters when you use long tools, a 4th axis, or tall fixtures. Measure from the table surface to the top of your tallest setup, then add tool length. If that stack is tight on 500 mm, take the 550 mm." data-zh="用长刀、四轴或高工装时，Z 向行程很重要。从工作台面量到最高装夹的顶部，再加上刀具长度。如果在 500 mm 上很紧张，就选 550 mm。">Z travel matters when you use long tools, a 4th axis, or tall fixtures. Measure from the table surface to the top of your tallest setup, then add tool length. If that stack is tight on 500 mm, take the 550 mm.</p>
+<p data-en="If your work is mostly small parts, plates under 450 mm, and budget is the priority, the VMC850 covers it. Send Lee your largest mold size on WhatsApp and he will confirm which one fits before you pay for space you never use." data-zh="如果你的活以小件为主、板宽在 450 mm 以内、预算优先，VMC850 就够了。把你最大的模具尺寸发给 Lee，他会先确认哪台合适，不让你为用不上的空间花钱。">If your work is mostly small parts, plates under 450 mm, and budget is the priority, the VMC850 covers it. Send Lee your largest mold size on WhatsApp and he will confirm which one fits before you pay for space you never use.</p>
+</div>
+</details>
+<details>
+<summary><div class="date" data-en="Dec 24, 2026" data-zh="2026年12月24日">Dec 24, 2026</div>
+<h3 data-en="When a Large Mold Needs a Gantry Machine" data-zh="大型模具为什么要用龙门">When a Large Mold Needs a Gantry Machine</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="A vertical machining center holds the workpiece on a moving table. As molds get bigger and heavier, table load and Y travel become the limit. A gantry machine carries the spindle on a bridge over a fixed or long-travel table, so large plates stay supported across their whole footprint." data-zh="立式加工中心把工件放在移动工作台上。模具越大越重，工作台承重和 Y 向行程就成了上限。龙门机床的主轴装在横梁上，跨在固定或长行程工作台上方，大板整个底面都有支撑。">A vertical machining center holds the workpiece on a moving table. As molds get bigger and heavier, table load and Y travel become the limit. A gantry machine carries the spindle on a bridge over a fixed or long-travel table, so large plates stay supported across their whole footprint.</p>
+<p data-en="Look at the range: GMC1611 travels 1600×1100×800 mm, and the series goes up to GMC3018 at 3000×1800×1000 mm. That is automotive panels, large injection molds, die-casting molds, and big base plates that simply do not fit a VMC envelope." data-zh="看行程范围：GMC1611 是 1600×1100×800 mm，系列最大到 GMC3018 的 3000×1800×1000 mm。这是汽车覆盖件、大型注塑模、压铸模和大底板的地盘，立式加工中心根本装不下。">Look at the range: GMC1611 travels 1600×1100×800 mm, and the series goes up to GMC3018 at 3000×1800×1000 mm. That is automotive panels, large injection molds, die-casting molds, and big base plates that simply do not fit a VMC envelope.</p>
+<p data-en="Rigidity is the second reason. Heavy roughing cuts on large steel plates need a structure that does not flex. The bridge design spreads cutting forces into both columns, which helps surface finish on wide flat areas." data-zh="第二个原因是刚性。大钢板重切削需要不变形的结构。龙门横梁把切削力分散到两侧立柱，大面积平面加工的表面质量更稳。">Rigidity is the second reason. Heavy roughing cuts on large steel plates need a structure that does not flex. The bridge design spreads cutting forces into both columns, which helps surface finish on wide flat areas.</p>
+<p data-en="The trade-off is floor space, foundation, and budget. If your largest mold fits a VMC1270 with clamping room to spare, stay with the VMC. If you are turning away big work or outsourcing it, send Lee the plate size and weight and he will match a gantry model to it." data-zh="代价是占地、地基和预算。如果你的最大模具在 VMC1270 上装夹还有余量，就继续用立式。如果大活接不了或要外协，把板尺寸和重量发给 Lee，他帮你对龙门型号。">The trade-off is floor space, foundation, and budget. If your largest mold fits a VMC1270 with clamping room to spare, stay with the VMC. If you are turning away big work or outsourcing it, send Lee the plate size and weight and he will match a gantry model to it.</p>
+</div>
+</details>
+<details>
+<summary><div class="date" data-en="Dec 20, 2026" data-zh="2026年12月20日">Dec 20, 2026</div>
+<h3 data-en="What to Check Before Shipment: Our Inspection Routine" data-zh="发货前验机看什么：我们的验机流程">What to Check Before Shipment: Our Inspection Routine</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="Before balance payment and loading, every machine is run and recorded. The point is simple: you see your actual machine working, not a showroom photo, while it is still in Tengzhou and anything can still be fixed." data-zh="付尾款和装柜之前，每台机器都要试机并录像。道理很简单：你看到的是你那台机器真正在运转，不是展厅照片，而且它还在滕州，有问题都来得及处理。">Before balance payment and loading, every machine is run and recorded. The point is simple: you see your actual machine working, not a showroom photo, while it is still in Tengzhou and anything can still be fixed.</p>
+<p data-en="The check covers spindle rotation, axis movement across full travel, tool change if a magazine is fitted, coolant flow, and the control panel. Photos cover the machine exterior, nameplate, accessories, and packing list items." data-zh="检查包括主轴旋转、各轴全行程移动、带刀库的换刀动作、冷却液流量和控制面板。照片拍机器外观、铭牌、附件和装箱清单上的每一项。">The check covers spindle rotation, axis movement across full travel, tool change if a magazine is fitted, coolant flow, and the control panel. Photos cover the machine exterior, nameplate, accessories, and packing list items.</p>
+<p data-en="Ask for the video to be continuous, not edited clips, and ask Lee to show the model plate in the same shot. If you have a test part in mind, say so before inspection day so it can be discussed in advance." data-zh="要求视频一镜到底、不要剪辑，并让 Lee 在同一画面里拍到型号铭牌。如果你有想试切的工件，提前说，验机前先商量好。">Ask for the video to be continuous, not edited clips, and ask Lee to show the model plate in the same shot. If you have a test part in mind, say so before inspection day so it can be discussed in advance.</p>
+<p data-en="Only after you approve the inspection photos and video does the machine get packed and loaded. That approval step is written into how we work, not an extra favor." data-zh="你确认验机照片和视频之后，机器才打包装柜。这一步确认是我们流程的一部分，不是额外人情。">Only after you approve the inspection photos and video does the machine get packed and loaded. That approval step is written into how we work, not an extra favor.</p>
+</div>
+</details>
+<details>
+<summary><div class="date" data-en="Dec 16, 2026" data-zh="2026年12月16日">Dec 16, 2026</div>
+<h3 data-en="Export Packing and Container Loading, Step by Step" data-zh="出口包装与装柜，一步一步说清">Export Packing and Container Loading, Step by Step</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="A machine that survives the road to the port and weeks at sea needs packing planned for moisture, movement, and forklift handling. Exposed machined surfaces get rust protection, moving parts are secured, and the machine is fixed to its base before wrapping." data-zh="机器要经得起去港口的路和海上几周，包装必须防潮、防移位、防叉车磕碰。外露加工面做防锈，活动部件固定，机器先固定在底座上再包裹。">A machine that survives the road to the port and weeks at sea needs packing planned for moisture, movement, and forklift handling. Exposed machined surfaces get rust protection, moving parts are secured, and the machine is fixed to its base before wrapping.</p>
+<p data-en="Accessories, manuals, and loose parts are packed separately and listed. The packing list should match what you receive item by item, so check it against the loading photos when the container arrives." data-zh="附件、说明书和散件单独包装并列清单。装箱清单应该和你收到的东西逐项对得上，柜子到货时对着装柜照片核对。">Accessories, manuals, and loose parts are packed separately and listed. The packing list should match what you receive item by item, so check it against the loading photos when the container arrives.</p>
+<p data-en="Loading photos show the machine entering the container and how it is secured inside. If your machine needs a flat rack or open-top container because of size, that is confirmed in the quotation, not discovered at the port." data-zh="装柜照片会拍机器进柜和柜内固定的样子。如果机器尺寸需要框架柜或开顶柜，报价时就确认，不会到港口才发现。">Loading photos show the machine entering the container and how it is secured inside. If your machine needs a flat rack or open-top container because of size, that is confirmed in the quotation, not discovered at the port.</p>
+<p data-en="Tell Lee your destination port early. Packing, container type, and freight are quoted together, so the number you approve is the number that ships." data-zh="尽早把目的港告诉 Lee。包装、柜型和运费一起报价，你确认的数字就是发货的数字。">Tell Lee your destination port early. Packing, container type, and freight are quoted together, so the number you approve is the number that ships.</p>
+</div>
+</details>
+<details>
+<summary><div class="date" data-en="Dec 12, 2026" data-zh="2026年12月12日">Dec 12, 2026</div>
+<h3 data-en="Why Buyers Source Machines from Tengzhou" data-zh="为什么买家来滕州选机">Why Buyers Source Machines from Tengzhou</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="Tengzhou in Shandong is one of China’s long-established machine tool towns. Machining centers, gantry machines, lathes, and milling machines are built here in volume, with casting, machining, assembly, and parts supply in the same area." data-zh="山东滕州是中国老牌机床产地之一。加工中心、龙门、车床、铣床在这里批量生产，铸造、加工、装配和配件供应都在同一片区域。">Tengzhou in Shandong is one of China’s long-established machine tool towns. Machining centers, gantry machines, lathes, and milling machines are built here in volume, with casting, machining, assembly, and parts supply in the same area.</p>
+<p data-en="That concentration matters for two reasons. First, configurations can be compared across workshops before you commit. Second, wear parts and accessories are close at hand, which shortens the wait when something needs replacing." data-zh="这种集中有两个好处。第一，下单前可以在多家车间之间比配置。第二，易损件和附件就在本地，需要更换时等待时间短。">That concentration matters for two reasons. First, configurations can be compared across workshops before you commit. Second, wear parts and accessories are close at hand, which shortens the wait when something needs replacing.</p>
+<p data-en="Lee works from Tengzhou and deals with buyers directly. You get one person who selects the machine, follows production, sends inspection video, and answers on WhatsApp after delivery, instead of a ticket queue." data-zh="Lee 就在滕州，直接和买家对接。选机、跟生产、发验机视频、到货后 WhatsApp 答疑，都是同一个人，不用排工单。">Lee works from Tengzhou and deals with buyers directly. You get one person who selects the machine, follows production, sends inspection video, and answers on WhatsApp after delivery, instead of a ticket queue.</p>
+<p data-en="Send your workpiece size, material, and destination port. That is enough to start a real quotation conversation." data-zh="发来工件尺寸、材料和目的港，就足够开始一次认真的报价沟通。">Send your workpiece size, material, and destination port. That is enough to start a real quotation conversation.</p>
+</div>
+</details>
+<details>
+<summary><div class="date" data-en="Dec 8, 2026" data-zh="2026年12月8日">Dec 8, 2026</div>
+<h3 data-en="Daily Maintenance That Keeps a Machining Center Accurate" data-zh="让加工中心保持精度的日常保养">Daily Maintenance That Keeps a Machining Center Accurate</h3>
+<div class="hint" data-en="Read article ↓" data-zh="展开阅读 ↓">Read article ↓</div></summary>
+<div class="article">
+<p data-en="Most accuracy loss in a mold shop is not dramatic failure. It is chips packed into way covers, low lubrication, dirty coolant, and a table that has not been stoned and cleaned in months. Small habits prevent most of it." data-zh="模具车间里精度变差，多数不是大故障，而是铁屑塞满导轨防护、润滑不足、冷却液脏、工作台几个月没清理打磨。小习惯能预防大部分问题。">Most accuracy loss in a mold shop is not dramatic failure. It is chips packed into way covers, low lubrication, dirty coolant, and a table that has not been stoned and cleaned in months. Small habits prevent most of it.</p>
+<p data-en="Each shift: clear chips from the table and way covers, check lubrication oil level, and wipe the spindle taper before loading tools. A dirty taper is a quiet cause of runout and poor finish." data-zh="每班：清理工作台和导轨防护上的铁屑，检查润滑油位，装刀前擦净主轴锥孔。锥孔脏是跳动大、表面差的隐形原因。">Each shift: clear chips from the table and way covers, check lubrication oil level, and wipe the spindle taper before loading tools. A dirty taper is a quiet cause of runout and poor finish.</p>
+<p data-en="Each week: clean coolant filters, check coolant concentration and smell, inspect air filter and dryer, and run each axis through full travel to spread lubrication. Keep the electrical cabinet filters clean so drives do not overheat." data-zh="每周：清洗冷却液过滤，检查冷却液浓度和气味，检查空气过滤和干燥器，各轴跑一遍全行程让润滑均匀。电柜滤网保持干净，驱动器才不会过热。">Each week: clean coolant filters, check coolant concentration and smell, inspect air filter and dryer, and run each axis through full travel to spread lubrication. Keep the electrical cabinet filters clean so drives do not overheat.</p>
+<p data-en="Each month: check level, backlash symptoms on test cuts, tool magazine operation, and cable and hose condition. Write it down in a simple log. When you message Lee about a problem, that log makes remote diagnosis much faster." data-zh="每月：检查水平、试切看反向间隙迹象、刀库动作、线缆和油管状态。记一个简单日志。你找 Lee 问问题时，这本日志能让远程判断快很多。">Each month: check level, backlash symptoms on test cuts, tool magazine operation, and cable and hose condition. Write it down in a simple log. When you message Lee about a problem, that log makes remote diagnosis much faster.</p>
+</div>
+</details>
+</div>
+</section>
+
 <section id="quote">
 <h2 data-en="Request a Quote" data-zh="获取报价">Request a Quote</h2>
 <p class="sub"><span data-en="Contact:" data-zh="联系人：">Contact:</span> <b>Lee</b> · <span data-en="WhatsApp / Phone:" data-zh="WhatsApp / 电话：">WhatsApp / Phone:</span> <a href="https://wa.me/8617683251517">+86 176 8325 1517</a></p>
@@ -129,6 +225,7 @@ footer{padding:40px 5%;border-top:1px solid #222;color:#8b96a5;line-height:1.8}
 <div data-en="Precision machines. Personally sourced." data-zh="精密机床，亲自把关选机。">Precision machines. Personally sourced.</div>
 </footer>
 <a class="float" href="https://wa.me/8617683251517" target="_blank">WhatsApp</a>
+<div id="detailbox" onclick="if(event.target==this)closeDetail()"><div id="detailcard"></div></div>
 <div id="lightbox" onclick="this.style.display='none'"><img id="lightImg" alt=""></div>
 
 <script>
@@ -157,10 +254,56 @@ function spec(m){
  if(m[5])s+='<br>'+(lang=='en'?'Table: ':'工作台：')+m[5]+' mm';
  return s;
 }
+
+const D={
+"VMC650":{en:["Small mold inserts, electrodes, prototypes and small precision parts for mold and parts shops.","Mold plates and workpieces within the 650×400×500 mm travel, leaving room for clamps or a vise.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["小型模具镶件、电极、样件和小精密零件，适合模具与零件加工车间。","模具板和工件在 650×400×500 mm 行程以内，并留出压板或虎钳空间。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"VMC850":{en:["The workhorse size for injection mold cavities and cores, mold bases and general precision parts.","Mold plates up to roughly 800 mm long and 500 mm wide, with clamping room on the 1000×500 mm table.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["注塑模模腔、模芯、模架和通用精密零件的主力规格。","模具板长约 800 mm、宽约 500 mm 以内，1000×500 mm 工作台留装夹空间。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"VMC855":{en:["Same class as the VMC850 with extra Y and Z room for wider mold plates, taller fixtures and long tools.","Mold plates up to roughly 800 mm long and 550 mm wide on the 1000×550 mm table.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["与 VMC850 同级，Y 向和 Z 向更宽裕，适合更宽的模具板、更高的工装和长刀。","模具板长约 800 mm、宽约 550 mm 以内，工作台 1000×550 mm。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"VMC1160":{en:["Medium and large injection molds, die-casting mold parts and bigger plates that outgrow an 850.","Workpieces within the 1100×600×600 mm travel, with clamping margin on all sides.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["中大型注塑模、压铸模零件和 850 装不下的较大板件。","工件在 1100×600×600 mm 行程以内，四周留装夹余量。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"VMC1165":{en:["Medium and large molds where the extra Y and Z over the VMC1160 saves repositioning.","Workpieces within the 1100×650×650 mm travel, with clamping margin on all sides.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["中大型模具，比 VMC1160 多出的 Y 向和 Z 向能减少二次装夹。","工件在 1100×650×650 mm 行程以内，四周留装夹余量。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"VMC1270":{en:["Large mold bases, automotive mold parts and heavy plates at the top of the vertical range.","Workpieces within the 1200×700×700 mm travel on the 1200×700 mm table.","Tool magazine, chip conveyor, coolant system, 4th axis and probing options — confirmed on inquiry."],
+zh:["大型模架、汽车模具零件和重型板件，立式系列的上限规格。","工件在 1200×700×700 mm 行程以内，工作台 1200×700 mm。","刀库、排屑器、冷却系统、四轴和测头等选配，询盘确认。"]},
+"T6":{en:["Fast drilling and tapping of housings, plates and small parts in batch production.","Small and medium parts within the 600×400×350 mm travel on the 700×400 mm table.","Tool magazine, coolant system and fixture options — confirmed on inquiry."],
+zh:["壳体、板件和小零件的批量快速钻孔攻牙。","中小零件在 600×400×350 mm 行程以内，工作台 700×400 mm。","刀库、冷却系统和工装夹具等选配，询盘确认。"]},
+"GMC1611":{en:["Entry gantry size for large injection molds, die-casting molds and wide base plates.","Plates and molds within the 1600×1100×800 mm travel, fully supported on the table.","Tool magazine, chip conveyor, coolant system and probing options — confirmed on inquiry."],
+zh:["龙门入门规格，适合大型注塑模、压铸模和宽底板。","板件和模具在 1600×1100×800 mm 行程以内，整个底面有支撑。","刀库、排屑器、冷却系统和测头等选配，询盘确认。"]},
+"GMC2013":{en:["Large molds and long plates where a vertical machine runs out of X travel.","Plates and molds within the 2000×1300×800 mm travel.","Tool magazine, chip conveyor, coolant system and probing options — confirmed on inquiry."],
+zh:["大型模具和长板件，立式机床 X 向行程不够时选它。","板件和模具在 2000×1300×800 mm 行程以内。","刀库、排屑器、冷却系统和测头等选配，询盘确认。"]},
+"GMC2016":{en:["Wide large molds, automotive tooling and heavy roughing on big steel plates.","Plates and molds within the 2000×1600×800 mm travel.","Tool magazine, chip conveyor, coolant system and probing options — confirmed on inquiry."],
+zh:["宽幅大型模具、汽车工装和大钢板重切削。","板件和模具在 2000×1600×800 mm 行程以内。","刀库、排屑器、冷却系统和测头等选配，询盘确认。"]},
+"GMC2518":{en:["Very large molds and panels, with 1000 mm Z travel for tall workpieces and long tools.","Plates and molds within the 2500×1800×1000 mm travel.","Tool magazine, chip conveyor, coolant system and probing options — confirmed on inquiry."],
+zh:["超大型模具和覆盖件，Z 向 1000 mm 适合高工件和长刀。","板件和模具在 2500×1800×1000 mm 行程以内。","刀库、排屑器、冷却系统和测头等选配，询盘确认。"]},
+"GMC3018":{en:["The largest gantry in the range, for oversized molds, panels and base plates.","Plates and molds within the 3000×1800×1000 mm travel.","Tool magazine, chip conveyor, coolant system and probing options — confirmed on inquiry."],
+zh:["系列最大龙门，适合超大模具、覆盖件和底板。","板件和模具在 3000×1800×1000 mm 行程以内。","刀库、排屑器、冷却系统和测头等选配，询盘确认。"]},
+"650":{en:["Bare machine frame for builders who fit their own CNC system, spindle and drives.","Frame travel 650×400×500 mm, table 800×400 mm. Final configuration is built to your plan.","CNC system, servo, spindle and accessory packages — confirmed on inquiry."],
+zh:["机床光机，适合自己配数控系统、主轴和驱动的组装客户。","光机行程 650×400×500 mm，工作台 800×400 mm，最终配置按你的方案配。","数控系统、伺服、主轴和附件包，询盘确认。"]},
+"CK6140":{en:["Shafts, flanges, sleeves and general turned parts for job shops and maintenance work.","Swing over bed Ø400 mm, spindle bore Ø52 mm, distance between centers 1000 mm.","Chuck, turret, tailstock and chip conveyor options — confirmed on inquiry."],
+zh:["轴类、法兰、套类和通用车削零件，适合加工车间和维修活。","床身回转直径 Ø400 mm，主轴通孔 Ø52 mm，两顶尖距 1000 mm。","卡盘、刀架、尾座和排屑器等选配，询盘确认。"]},
+"5H":{en:["General milling, slotting and mold repair work in tool rooms and maintenance shops.","Full specifications confirmed on inquiry — send Lee your workpiece size and he will confirm fit.","Accessory and configuration options — confirmed on inquiry."],
+zh:["工具间和维修车间的通用铣削、开槽和模具修配。","完整参数询盘确认，把工件尺寸发给 Lee，他确认是否合适。","附件和配置选配，询盘确认。"]}
+};
+let curDetail=-1;
+function openDetail(i){
+ curDetail=i;const m=M[i],d=D[m[0]][lang];
+ const L=lang=='en'?['Applications','Workpiece / Mold Size','Options','Full specifications, price and lead time confirmed on inquiry.','Ask Price on WhatsApp →']
+                  :['适用工件 / 行业','适合的模具 / 工件尺寸','可选配置','完整参数、价格和交期询盘确认。','WhatsApp 询价 →'];
+ document.getElementById('detailcard').innerHTML=
+ `<button id="detailclose" onclick="closeDetail()" aria-label="Close">×</button><img src="${IMG[m[1]]}" alt="${m[0]}"><div class="dbody"><h3>${m[0]}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><h4>${L[0]}</h4><p>${d[0]}</p><h4>${L[1]}</h4><p>${d[1]}</p><h4>${L[2]}</h4><p>${d[2]}</p><p style="margin-top:16px;color:#93a1b1">${L[3]}</p><a class="btn wa" href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${L[4]}</a></div>`;
+ document.getElementById('detailbox').style.display='flex';
+}
+function closeDetail(){curDetail=-1;document.getElementById('detailbox').style.display='none';}
+document.addEventListener('keydown',e=>{if(e.key=='Escape')closeDetail();});
+
 function render(){
- document.getElementById('grid').innerHTML=M.map(m=>`<div class="card"><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><div class="body"><h3>${m[0]}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><a href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${lang=='en'?'Ask Price →':'询价 →'}</a></div></div>`).join('');
+ document.getElementById('grid').innerHTML=M.map((m,i)=>`<div class="card"><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><div class="body"><h3>${m[0]}</h3><p>${lang=='en'?m[2]:m[3]}</p><div class="spec">${spec(m)}</div><div class="actions"><button class="detailbtn" onclick="openDetail(${i})">${lang=='en'?'Details':'详情'}</button><a href="https://wa.me/8617683251517?text=${encodeURIComponent((lang=='en'?'Hello Lee, please quote ':'你好 Lee，请报一下 ')+m[0])}" target="_blank">${lang=='en'?'Ask Price →':'询价 →'}</a></div></div></div>`).join('');
  document.getElementById('galleryGrid').innerHTML=M.map(m=>`<figure><img src="${IMG[m[1]]}" alt="${m[0]}" loading="lazy" onclick="zoom(this.src)"><figcaption>${m[0]} · ${lang=='en'?m[2]:m[3]}</figcaption></figure>`).join('');
  document.getElementById('model').innerHTML=M.map(m=>`<option>${m[0]} ${lang=='en'?m[2]:m[3]}</option>`).join('');
+ if(curDetail>=0)openDetail(curDetail);
 }
 function setLang(l){
  lang=l;localStorage.setItem('zhiyu-lang',l);document.documentElement.lang=l=='zh'?'zh-CN':'en';
