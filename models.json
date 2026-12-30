@@ -1,14 +1,29 @@
 {
   "meta": {
-    "updated": "2026-12-29",
-    "note": "单一事实源。verified=大兴厂家官网公开值/原站核到（待Lee复核）；reference=同规格参考或非厂家官网来源，询盘确认，不得当确定参数；conflict=来源冲突待厂家确认；pending=未核到。最终以书面报价单为准。",
+    "updated": "2026-12-30",
+    "note": "单一事实源。verified=厂家官网公开值/原站核到且有复核（待Lee复核）；reference=同规格参考或非厂家官网来源，询盘确认，不得当确定参数；conflict=来源冲突待厂家确认；pending=未核到或仅原站目录值待厂家书面确认（T6/CK6140已降级）。最终以书面报价单为准。",
     "top5": [
       "VMC850",
       "VMC855",
       "VMC1160",
       "CK6140",
       "T6"
-    ]
+    ],
+    "counts": {
+      "all_models": {
+        "verified": 35,
+        "reference": 23,
+        "pending": 55,
+        "conflict": 2
+      },
+      "top5": {
+        "verified": 22,
+        "reference": 21,
+        "pending": 49,
+        "conflict": 2
+      },
+      "total_fields": 115
+    }
   },
   "models": {
     "VMC850": {
@@ -338,14 +353,16 @@
     },
     "T6": {
       "travel_xyz_mm": {
-        "value": "600×400×350",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "600×400×350（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "600×400×350 (catalog value, pending factory confirmation)"
       },
       "table_size_mm": {
-        "value": "700×400",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "700×400（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "700×400 (catalog value, pending factory confirmation)"
       },
       "table_load_kg": {
         "value": "待确认",
@@ -432,59 +449,70 @@
     },
     "CK6140": {
       "swing_over_bed_mm": {
-        "value": "Ø400",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "Ø400（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "Ø400 (catalog value, pending factory confirmation)"
       },
       "swing_over_carriage_mm": {
-        "value": "Ø200",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "Ø200（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "Ø200 (catalog value, pending factory confirmation)"
       },
       "distance_between_centers_mm": {
-        "value": "1000",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "1000（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "1000 (catalog value, pending factory confirmation)"
       },
       "spindle_bore_mm": {
-        "value": "Ø52",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "Ø52（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "Ø52 (catalog value, pending factory confirmation)"
       },
       "spindle_speed_rpm": {
-        "value": "50–2200",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "50–2200（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "50–2200 (catalog value, pending factory confirmation)"
       },
       "spindle_power_kw": {
-        "value": "5.5",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "5.5（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "5.5 (catalog value, pending factory confirmation)"
       },
       "turret_stations": {
-        "value": "4",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "4（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "4 (catalog value, pending factory confirmation)"
       },
       "travel_xz_mm": {
-        "value": "220 / 1500",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "220 / 1500（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "220 / 1500 (catalog value, pending factory confirmation)"
       },
       "rapid_traverse_m_min": {
-        "value": "6 / 8",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "6 / 8（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "6 / 8 (catalog value, pending factory confirmation)"
       },
       "chuck_mm": {
-        "value": "Ø200",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "Ø200（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "Ø200 (catalog value, pending factory confirmation)"
       },
       "power_supply": {
-        "value": "380V",
-        "source": "tzdxjc.com 原站目录（2026-12-26 核查）",
-        "status": "verified"
+        "value": "380V（目录值，待厂家确认）",
+        "source": "tzdxjc.com 原站目录（2026-12-26 核查）；仅原站目录值，无厂家官网复核且外部同名机型参数不一致，降为待确认，须厂家书面确认",
+        "status": "pending",
+        "value_en": "380V (catalog value, pending factory confirmation)"
       },
       "positioning_accuracy_mm": {
         "value": "待确认",
